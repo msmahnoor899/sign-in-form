@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>sign in form</title>
+</head>
+<body>
+    
+    <div class="flex justify-center items-center h-auto w-auto z-0 bg-blue-100 ">
+        <div  class="w-80 h-100 bg-blue-300 rounded-full blur-3xl z-10 opacity-50 absolute top-0 left-0"></div>
+        <div class="w-80 h-100 bg-blue-300 rounded-full blur-3xl z-10 opacity-50 absolute bottom-0 right-0"></div>
+        <!--<div class="h-auto w-auto m-0 grid grid-rows-2 flex justify-center items-center">
+            <h1 class="flex justify-center items-center text-3xl">sign up form</h1>-->
+        
+            <div class="grid flex justify-center items-center my-5"> 
+                <h1 class="flex justify-center items-center text-3xl  font-bold my-10">sign up form</h1>
+        <form onsubmit="GetValue(event, 'username', 'firstname', 'lastname', 'email', 'password', 'repeat_password')" >
+    <div class="border-2 rounded-2xl p-10 mb-10 flex justify-center items-center w-[100%] h-auto bg-gradient-to-t from-sky-300 via-80% to-gray-100 to-80% ">
+        
+            <div class="m-0">
+        <p>Username</p>
+        <input type="text"  name="username_field " id="username" class=" w-[100%] border border-gray-500 mb-3 rounded-xl py-1 px-3" placeholder="" required/>
+
+        <p>First name</p>
+        <input type="text" name="firstame_field" id="firstname" class=" w-[100%] border border-gray-500 mb-3 rounded-xl py-1 px-3" placeholder="" required>
+
+        <p>Last name</p>
+        <input type="text" name="lastname_field" id="lastname" class=" w-[100%] border border-gray-500 mb-3 rounded-xl py-1 px-3" placeholder="" required>
+
+        <p>E-mail</p>
+        <input type="email" name="email_field" id="email" class=" w-[100%] border border-gray-500 mb-3 rounded-xl py-1 px-3" placeholder="" required>
+
+        <p>Password</p>
+        <input type="text" name="password_field" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$" id="password" class=" w-[100%] border border-gray-500 mb-3 rounded-xl py-1 px-3" placeholder="" required>
+
+        <p>Repeat Password</p>
+        <input type="text" name="repeat_password_field" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$" id="repeat_password" class=" w-[100%] border border-gray-500 mb-3 rounded-xl py-1 px-3" placeholder="" required>
+        
+        <button type="submit" id="submit_btn" class="bg-green-500 w-[100%] mt-3 border border-gray-500 mb-3 rounded-xl py-1 px-3 text-wrap"> sign up </button>
+        </div>
+    </div>
+    </form>
+    </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
